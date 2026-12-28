@@ -1,0 +1,9 @@
+09:52:58 [prepare] 6000 images, splits {'train': 4198, 'val': 903, 'test': 899}, duplicates {'n_images': 6000, 'n_unique': 5981, 'n_dup_groups': 15, 'n_dup_images': 34, 'n_label_conflict_groups': 4}
+09:59:28 [baseline] SVM-RBF (spectroscopic signature): params {'svc__C': 1, 'svc__gamma': 'scale'}, test acc 0.7709
+09:59:44 [baseline] Random Forest (spectroscopic signature): params {'max_depth': 20}, test acc 0.7297
+09:59:45 [baseline] k-NN (spectroscopic signature): params {'kneighborsclassifier__n_neighbors': 21}, test acc 0.6796
+10:00:38 [baseline] Logistic Regression (spectroscopic signature): params {'logisticregression__C': 1}, test acc 0.7864
+10:05:13 [baseline] SVM-RBF (PCA-100 raw pixels): params {'svc__C': 10}, test acc 0.5261
+10:12:47 [permutation] true acc 0.7864, null 0.1328+-0.0022, p=0.1667
+10:14:08 [prepare] 6000 images, splits {'train': 4198, 'val': 903, 'test': 899}, duplicates {'n_images': 6000, 'n_unique': 5981, 'n_dup_groups': 15, 'n_dup_images': 34, 'n_label_conflict_groups': 4}
+10:19:39 [fssl_full] ep   1/2 loss 2.1625 acc 0.3459 | val loss 1.0785 acc 0.5936 f1 0.5850

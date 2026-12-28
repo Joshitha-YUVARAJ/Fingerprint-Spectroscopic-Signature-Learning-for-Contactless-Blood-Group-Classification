@@ -1,0 +1,28 @@
+{
+  "variant": "fixed_gabor",
+  "label": "w/o learnable Gabor bank",
+  "params": 3911690,
+  "best_epoch": 2,
+  "best_val_f1": 0.7852254056662296,
+  "train_time_s": 83.45170879364014,
+  "latency_ms": 16.60952333671351,
+  "device": "cuda",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.0009524712195765,
+      "train_acc": 0.4233173076923077,
+      "val_loss": 0.9211902022361755,
+      "val_acc": 0.6821705426356589,
+      "val_f1": 0.6705570955067585
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.525414619079003,
+      "train_acc": 0.6536057692307692,
+      "val_loss": 0.6765451431274414,
+      "val_acc": 0.7873754152823921,
+      "val_f1": 0.7852254056662296
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "variant": "concat_fusion",
+  "label": "w/o spectral-guided attention (concat)",
+  "params": 3368330,
+  "best_epoch": 2,
+  "best_val_f1": 0.7980475263553795,
+  "train_time_s": 102.0955753326416,
+  "latency_ms": 14.998990002398688,
+  "device": "cuda",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.0346317823116595,
+      "train_acc": 0.42620192307692306,
+      "val_loss": 1.77871572971344,
+      "val_acc": 0.3089700996677741,
+      "val_f1": 0.2634340670427877
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.5098136204939623,
+      "train_acc": 0.6673076923076923,
+      "val_loss": 0.6624922156333923,
+      "val_acc": 0.7973421926910299,
+      "val_f1": 0.7980475263553795
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "variant": "no_supcon",
+  "label": "w/o supervised contrastive loss",
+  "params": 3911818,
+  "best_epoch": 2,
+  "best_val_f1": 0.7790777751110204,
+  "train_time_s": 107.42619228363037,
+  "latency_ms": 21.999353341137372,
+  "device": "cuda",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.6244466598217304,
+      "train_acc": 0.41634615384615387,
+      "val_loss": 0.9010492563247681,
+      "val_acc": 0.707641196013289,
+      "val_f1": 0.6989871928972755
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.184359205686129,
+      "train_acc": 0.65,
+      "val_loss": 0.6791741251945496,
+      "val_acc": 0.7818383167220376,
+      "val_f1": 0.7790777751110204
+    }
+  ]
+}

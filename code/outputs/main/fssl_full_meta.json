@@ -1,0 +1,28 @@
+{
+  "variant": "fssl_full",
+  "label": "FSSL-Net (proposed)",
+  "params": 3911818,
+  "best_epoch": 2,
+  "best_val_f1": 0.7942176748015329,
+  "train_time_s": 111.42390465736389,
+  "latency_ms": 16.261240001767874,
+  "device": "cuda",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.997829268528865,
+      "train_acc": 0.42596153846153845,
+      "val_loss": 0.9178093671798706,
+      "val_acc": 0.6655592469545958,
+      "val_f1": 0.6542258689342677
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.518022898527292,
+      "train_acc": 0.653125,
+      "val_loss": 0.6525670886039734,
+      "val_acc": 0.7962347729789591,
+      "val_f1": 0.7942176748015329
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "variant": "spectral_only",
+  "label": "Spectral branch only",
+  "params": 397426,
+  "best_epoch": 2,
+  "best_val_f1": 0.6623409752087003,
+  "train_time_s": 44.334484338760376,
+  "latency_ms": 8.448836673051119,
+  "device": "cuda",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.7584531142161444,
+      "train_acc": 0.35841346153846154,
+      "val_loss": 1.0491710901260376,
+      "val_acc": 0.627906976744186,
+      "val_f1": 0.6184244270826402
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3342092605737539,
+      "train_acc": 0.5747596153846154,
+      "val_loss": 0.9880954027175903,
+      "val_acc": 0.6722037652270211,
+      "val_f1": 0.6623409752087003
+    }
+  ]
+}

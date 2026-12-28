@@ -1,0 +1,28 @@
+{
+  "variant": "spatial_only",
+  "label": "Spatial branch only (SE-ResNet)",
+  "params": 3005600,
+  "best_epoch": 2,
+  "best_val_f1": 0.8056786929775424,
+  "train_time_s": 60.03518199920654,
+  "latency_ms": 7.4883766782780485,
+  "device": "cuda",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.6604883762506337,
+      "train_acc": 0.4028846153846154,
+      "val_loss": 3.377593994140625,
+      "val_acc": 0.30454042081949056,
+      "val_f1": 0.2928636956841223
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.2274912907527042,
+      "train_acc": 0.6360576923076923,
+      "val_loss": 0.6929759979248047,
+      "val_acc": 0.8028792912513842,
+      "val_f1": 0.8056786929775424
+    }
+  ]
+}
